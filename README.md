@@ -1,5 +1,7 @@
 # CoT Mod Agent Skills / Course of Temptation 模组开发 Agent Skills
 
+[![CI](https://github.com/XLWZ/CoT-Modding-Agent-Skills/actions/workflows/ci.yml/badge.svg)](https://github.com/XLWZ/CoT-Modding-Agent-Skills/actions/workflows/ci.yml)
+
 **语言 / Language:** [中文](#中文) | [English](#english)
 
 面向 **Course of Temptation**（SugarCube 2.36.1 + `sugarcube-2-ModLoader`）的模块化 Agent Skills 集合，包含开发工作流、SugarCube 2 参考、CoT 内部系统与内容 Schema、三层测试及配套 CLI 脚本。
@@ -15,13 +17,13 @@
 
 ```bash
 # 在你的 CoT 游戏/工作区根目录执行
-git clone <你的仓库地址> .agents/skills
+git clone https://github.com/XLWZ/CoT-Modding-Agent-Skills.git .agents/skills
 
 # 后续更新
 git -C .agents/skills pull
 ```
 
-> 若你的 Agent 工具使用 `.claude/skills` 等其他目录，直接 `git clone <你的仓库地址> .claude/skills` 即可；文档中的命令行示例按需替换前缀路径。
+> 若你的 Agent 工具使用 `.claude/skills` 等其他目录，直接 `git clone https://github.com/XLWZ/CoT-Modding-Agent-Skills.git .claude/skills` 即可；文档中的命令行示例按需替换前缀路径。
 
 ### Skill 目录一览
 
@@ -83,7 +85,7 @@ Each skill directory lives directly at the repository root, so you can clone thi
 
 ```bash
 # Run in your CoT workspace root
-git clone <repo-url> .agents/skills
+git clone https://github.com/XLWZ/CoT-Modding-Agent-Skills.git .agents/skills
 
 # Update later
 git -C .agents/skills pull
