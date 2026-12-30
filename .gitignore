@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / temporary outputs
+node_modules/
+dist/
+*.log
+*.tmp
+
+# Game binaries / mod archives (never commit copyrighted game files)
+*.html
+*.apk
+*.zip
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
